@@ -82,14 +82,14 @@ T3.1, T3.2, T3.3, T3.5 can start in parallel with M2.
 | [x] | T4.6 | Windows build (NSIS + portable x64; cross-build or GitHub Actions) | T2.8, T3.6 | S | (merge 909f596; the Windows build was checked by the user on 2026-10-05)
 | [x] | T4.7 | User README (in English): installation, LAN, firewall | T4.5, T4.6, T3.7 | S | (merge 70fa5d7; checked by the user on 2026-10-05)
 
-**✅ M4:** the budgets from `05` §9 are met on both machines; the dmg and exe are installed and work; LAN between the built versions works.
+**✅ M4 (closed 2026-10-05 by the user's decision):** the dmg and exe are installed and work; LAN between the built versions works; the budgets from `05` §9 are met on the Mac. The Windows laptop measurement (T4.3, T4.4) was waived by the user and was not done: the Windows budgets (RAM ≤ 700 MB, VRAM ≤ 350 MB, FPS 60, tick p95 ≤ 4 ms, tier 2x) stay unverified.
 
 ## M5 — Backlog after M4 (at the user's discretion)
 
 | | ID | Task | Depends on | Size |
 |---|---|---|---|---|
 | [x] | T5.1 | Client in a network game: menu buttons look unavailable, "the host's turn" hint | T3.6, T3.4 | S | (merge cd572dd)
-| [ ] | T5.2 | White screen/window freeze during long network play (Windows more often, Mac less): diagnosis, cause, fix, watchdog | T3.6, T4.5, T4.6 | M | (merged 96c967c; stays open until the user check: a long Mac <-> Windows game on the new build)
+| [x] | T5.2 | White screen/window freeze during long network play (Windows more often, Mac less): diagnosis, cause, fix, watchdog | T3.6, T4.5, T4.6 | M | (merged 96c967c; closed 2026-10-05 by the user's decision without the long Mac <-> Windows check; root cause was not found, diagnostics/watchdog stay in the code)
 | [x] | T5.3 | Automatic dmg+exe build on the Mac after a merge into main (local, git hook, no cloud CI: original assets) | T4.5, T4.6 | S–M | (merge 49ec902)
 | [x] | T5.5 | Tidy `dist/` layout: `latest/` with stable names, `archive/` with one previous build, hard links, migration of the flat folder | T5.3 | S | (merge 6db99d5)
 | [x] | T5.6 | Blurry UI/HUD elements (delivery marker, menu items) at the 3x tier while the scene is crisp: diagnosis and fix | T1.7, T2.5, T2.6, T4.4 | S–M | (merge 7863b72)

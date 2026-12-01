@@ -1,6 +1,6 @@
 # STATUS — state of the work (maintained only by the orchestrator `/orchestrate`)
 
-Updated: 2026-10-05 · Last merge: FIX-12 c7f4bae
+Updated: 2026-10-05 · Last merge: FIX-12 c7f4bae · Project closed
 
 ## In progress
 | ID | attempt | branch | worktree | started |
@@ -12,13 +12,10 @@ Updated: 2026-10-05 · Last merge: FIX-12 c7f4bae
 | M1 | passed |
 | M2 | passed |
 | M3 | passed |
-| M4 | in progress (started early, before M3 acceptance) |
+| M4 | passed (closed by the user's decision on 2026-10-05; Windows laptop measurement waived, not done) |
 
 ## Needed from you
-The M4 gates are not closed yet, waiting on:
-1. **Measurement on the Windows laptop (T4.3, T4.4)** — in the evening, package `~/Desktop/at-win-measure/` (installer + `INSTRUCTIONS-for-Claude.md`, docs/08): budgets from `05` §9 (RAM ≤ 700 MB, VRAM ≤ 350 MB, FPS 60, tick p95 ≤ 4 ms), confirm tier 2x. Also collect evidence for the white screen (T5.2).
-2. ~~(Optional) the behavioral "original" column in `docs/05` §5~~ — closed by the user's decision on 2026-10-05: no more Ruffle recordings; scenarios 3, 4, 7 stay "not measured" and #6 Hardcore stays at the tolerance limit (1.2°), accepted as is.
-The user checked the README (T4.7) and the dmg (T4.5) on 2026-10-05, README: the "Verification status" section was removed.
+Nothing. On 2026-10-05 the user waived the two remaining items: the Windows laptop measurement (T4.3, T4.4) and the long Mac <-> Windows game (T5.2). Both stay unverified; see the log.
 
 ## Blocked
 —
@@ -205,3 +202,5 @@ The user checked the README (T4.7) and the dmg (T4.5) on 2026-10-05, README: the
 - 2026-10-05 stop: all queued work done (until FIX-11). Nothing in progress.
 - 2026-10-05 T4.6 closed: the user confirmed the Windows build (Setup/portable exe) was checked on Windows 10. Still open on the user's side: the laptop measurements (T4.3, T4.4) and the long Mac <-> Windows game (T5.2).
 - 2026-10-05 FIX-12 merged c7f4bae (attempt 1): master volume — settings.json, hotkeys -/= and ` / F8, indicator, F2 slider
+- 2026-10-05 FIX-12 checked by the user (master volume works).
+- 2026-10-05 PROJECT CLOSED at the user's decision: the Windows laptop measurement (T4.3, T4.4) and the long Mac <-> Windows check (T5.2) were waived, not performed. Consequences: Windows budgets (RAM/VRAM/FPS/tick) are unverified; the white-screen root cause is unknown (diagnostics, watchdog and crash.log stay in the build). M4 gate = passed, T5.2 = closed.
